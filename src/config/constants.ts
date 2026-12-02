@@ -1,0 +1,9 @@
+export const APP_NAME = 'Postbox';
+export const SESSION_COOKIE_NAME = 'postbox_session';
+export const SESSION_DURATION_SECONDS = 60 * 60 * 24 * 7;
+export const PAGINATION = { DEFAULT_PAGE: 1, PAGE_SIZE: 10 } as const;
+export const ORDER_LIMITS = { MIN_MAILBOXES: 1, MAX_MAILBOXES: 50 } as const;
+export const PROVIDERS = ['GOOGLE', 'MICROSOFT'] as const;
+export const ORDER_STATUSES = ['PENDING', 'PROVISIONING', 'ACTIVE', 'FAILED'] as const;
+export const PROVIDER_DEFAULTS = { FAILURE_RATE: 0.2, CALL_DELAY_MS: 2500 } as const;
+export const WORKER_DEFAULTS = { POLL_INTERVAL_MS: 1000 } as const;
